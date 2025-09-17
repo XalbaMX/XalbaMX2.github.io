@@ -1,0 +1,59 @@
+body {
+    font-size: 24pt;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 
+    'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+    margin: 5cm; 
+}
+
+tei-del {
+    text-decoration: 
+    line-through
+    color(srgb red rgb(38, 202, 38) blue);
+}
+
+tei-choice {
+    color: blue;
+}
+
+tei-orig {
+     color:chartreuse
+}
+
+tei-abbr {
+    text-decoration;
+    color: chocolate;
+}
+
+tei-name {
+    text-decoration: 
+    underline
+}
+
+tei-line {
+    -ms-line-break: auto; 
+
+}
+
+tei-abbr {
+    position: absolute;
+    top: 100;
+    left: 0;
+    background: rgb(red, green, blue);
+    color: burlywood;
+    padding: 8px;
+    border-radius: 4px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s;
+    white-space: nowrap;
+    z-index: 1000;
+}
+
+tei-add {
+    text-decoration: underline;
+    color: coral;
+}
+
+tei-background { 
+    color:blueviolet;
+}
